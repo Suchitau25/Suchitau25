@@ -23,6 +23,7 @@ I conduct manual and automated accessibility audits against **WCAG 2.1 / 2.2 AA*
 | Project / Repository | Issue Focus | WCAG Criteria | Status | Report Link |
 | :--- | :--- | :--- | :--- | :--- |
 | **Material UI (`mui/material-ui`)** | Skip link fails to shift programmatic DOM focus | **2.4.1** Bypass Blocks<br>**2.4.3** Focus Order | **Closed (Fixed)** | [#48943](https://github.com/mui/material-ui/issues/48943) |
+| **Material UI (`mui/material-ui`)** | Visual eyebrow label "Products" rendered as heading level 2 | **1.3.1** Info and Relationships | **Open** | [#48952](https://github.com/mui/material-ui/issues/48952) |
 ---
 
 ### 📫 Connect With Me
